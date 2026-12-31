@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # 解除 ColorOS AAAA 拦截 —— 安装脚本
 # 签名 YG-5BE7-351E-C3DA-CEEC / @tomatomd
 # 只写模块目录，不碰 /system /vendor /product /odm，不需要重启即可生效（service.sh 会常驻校验）

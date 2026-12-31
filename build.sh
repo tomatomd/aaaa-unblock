@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # 构建 aaaa_unblock 模块 zip（KernelSU / Magisk 可直接刷入）
 # 签名 YG-5BE7-351E-C3DA-CEEC / @tomatomd
 #
@@ -16,6 +18,8 @@ command -v zip >/dev/null 2>&1 || { echo "need zip"; exit 1; }
 rm -rf "$STAGE"
 mkdir -p "$STAGE" "$(dirname "$OUT")"
 cp "$BASE/module.prop" "$BASE/customize.sh" "$BASE/service.sh" "$BASE/uninstall.sh" "$STAGE/"
+# 许可随产物分发（MITNC-1.0 §1 要求副本带上版权与许可声明）
+cp "$BASE/LICENSE" "$STAGE/LICENSE"
 
 # 换行统一 LF（Magisk 要求），脚本 0755、module.prop 0644
 for f in "$STAGE"/*.sh "$STAGE/module.prop"; do
@@ -28,7 +32,7 @@ chmod 0644 "$STAGE/module.prop"
 : > "$STAGE/skip_mount"
 
 rm -f "$OUT"
-( cd "$STAGE" && zip -q -r -X "$OUT" module.prop customize.sh service.sh uninstall.sh skip_mount )
+( cd "$STAGE" && zip -q -r -X "$OUT" module.prop customize.sh service.sh uninstall.sh skip_mount LICENSE )
 rm -rf "$STAGE"
 
 echo "built: $OUT"

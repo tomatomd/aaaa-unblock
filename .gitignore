@@ -1,4 +1,7 @@
 dist/
 .stage/
 *.zip
-*.lf
+*.lf.release-body.md
+.release-id.txt
+.release.json
+.upload-url.txt

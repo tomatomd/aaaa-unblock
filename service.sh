@@ -1,4 +1,6 @@
 #!/system/bin/sh
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # 解除 ColorOS 的 AAAA 查询拦截 —— late_start service 常驻校验
 # 签名 YG-5BE7-351E-C3DA-CEEC / @tomatomd
 #

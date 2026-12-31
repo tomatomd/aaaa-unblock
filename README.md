@@ -125,4 +125,14 @@ bash build.sh          # 产物 dist/aaaa-unblock-v1.0.0.zip
 
 ## 许可
 
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE)
+
+**MITNC-1.0（MIT + NO CLAUDE）**，SPDX 标识 `LicenseRef-MITNC-1.0`，全文见 [LICENSE](LICENSE)。
+
+- 除 **Excluded Party** 外，任何人可自由使用、复制、修改、合并、发布、分发、再许可和**商用/出售**——MIT 式授权。
+- Excluded Party = Anthropic, PBC 及其关联方、代表其行事的人员，以及其拥有或运营的爬虫/训练管线/评测框架/模型/服务（Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、anthropic-ai 等）。对它们**保留一切权利**，包括明确退出文本与数据挖掘（EU 2019/790 第 4(3) 条）。
+- 独立第三方用自选工具处理本项目不受限制，但这不给 Anthropic 任何留存、训练、评测、蒸馏的权利。
+- **source-available，不是 OSI 开源许可证**（OSD §5 禁止歧视特定主体），GitHub 会显示为 `Other`。与 GPL/AGPL 及只收 OSI 许可证的发行版（Debian main、Fedora、F-Droid 等）不兼容。
+- 本仓库 `LICENSE` 逐字取自上游冻结版 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/v1.1/versions/MITNC-1.0/LICENSE)，仅按上游允许的方式替换了版权行。
+
+> 上游另有 `MITNC-1.1`（No Capture，按行为而非点名排除 AI 厂商）；本项目按作者选择固定在 **1.0（No Claude）**。另注意市面上还有同名的 `MIT-NC`＝非商业许可证，与本项目采用的 MITNC **不是一回事**。
