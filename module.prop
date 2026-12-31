@@ -1,0 +1,6 @@
+id=aaaa_unblock
+name=解除 ColorOS 的 AAAA 查询拦截
+version=v1.0.0
+versionCode=1
+author=@tomatomd
+description=删除 oplusDnsRuleCmd 在 wlan0 上插入的 QTYPE=28(AAAA) REJECT 规则（iptables/ip6tables），让只有 AAAA 记录的域名恢复解析；每 5 分钟校验一次，不改系统分区，停用模块并重启即完全回退。签名 YG-5BE7-351E-C3DA-CEEC
