@@ -5,3 +5,7 @@ dist/
 .release-id.txt
 .release.json
 .upload-url.txt
+
+# 发布过程文件，不入库
+.release-body.md
+.release-resp.json
